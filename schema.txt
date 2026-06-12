@@ -1,0 +1,11 @@
+-- TRANSACTION SCHEMA -- 
+
+Field	                         ----Why it matters for fraud
+transaction_id	                 ----unique handle for tracing
+payer_id	                     ----one who's paying 
+payee_id                         ----one who's receiving (the fraud side)
+amount	                         ----deviation from normal = signal
+location (city or lat/long)	     ----enables impossible-travel detection
+device_id	                     ----new device = risk signal
+timestamp	                     ----the spine of every time-based feature
+
