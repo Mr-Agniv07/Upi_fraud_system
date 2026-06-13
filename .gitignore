@@ -19,3 +19,4 @@ Thumbs.db
 # Scratch output
 stream_out.txt
 *.log
+eval_out.txt

@@ -79,4 +79,8 @@ def stream_transactions(rate_per_second):
             print(transaction)
             time.sleep(delay)
 
-stream_transactions(rate_per_second=5)
+
+if __name__ == "__main__":
+
+    stream_transactions(rate_per_second=5)
+
